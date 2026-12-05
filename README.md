@@ -48,7 +48,7 @@
 # 🚀 Featured Projects
 | Repository | Description | Primary Language | Stars | Forks |
 |---|---|---|---:|---:|
-| [deployx](https://github.com/Rukeshkumar914/deployx) | Automated deployment platform using FastAPI, Docker, and GitHub Actions | Python |  0 | 0 |
+| [deployx](https://github.com/Rukeshkumar914/deployx) | Automated deployment platform using FastAPI, Docker, and GitHub Actions | Python | 0 | 0 |
 | [cloudforge](https://github.com/Rukeshkumar914/cloudforge) | Python-based Linux system monitoring with automated testing using pytest | Python | 0 | 0 |
 | [InfraPilot](https://github.com/Rukeshkumar914/infrapilot) | Linux infrastructure diagnostics and automation toolkit for CPU, RAM, disk, and system monitoring | Python |  0 | 0 |
 | [NimbusOps](https://github.com/Rukeshkumar914/NimbusOps) | End-to-end DevOps platform combining Python, PostgreSQL, Docker, CI/CD pipelines, health checks, and deployment history | Python |  0 | 0 |
